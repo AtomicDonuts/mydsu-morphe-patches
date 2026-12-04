@@ -132,22 +132,6 @@ gradle-app.setting
 # Dependency directories
 node_modules/
 
-# gradle properties, due to Github token
-/gradle.properties
-
 # Ignore IDEA files
 .idea/
 local.properties
-
-# Local MyDSU analysis/binaries/personal dumps
-/apk/
-/output/
-/tools/
-/keystore/
-/native_hook/
-/.agents/
-AREA RISERVATA*
-analisi_patching_on_device.txt
-prompt_multi_agente_mydsu.md
-report_tecnico.txt
-REPRODUCE.md

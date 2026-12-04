@@ -18,8 +18,8 @@ patches {
         description = "0ms Offline QR Mensa shortcut patch for MyDSU (com.ristocloudgroup.mydsu)"
         source = "https://github.com/AtomicDonuts/mydsu-morphe-patches.git"
         author = "AtomicDonuts"
-        contact = "na"
-        website = "na"
+        contact = "https://github.com/AtomicDonuts/mydsu-morphe-patches/issues"
+        website = "https://github.com/AtomicDonuts/mydsu-morphe-patches"
         license = "GPLv3"
     }
 }
